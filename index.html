@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Beauty Lab — косметология и гинекология, Бишкек</title>
+  <meta name="description" content="Beauty Lab — клиника инновационной косметологии и гинекологии доказательной медицины. Бишкек, ул. Исы Ахунбаева, 127/1, 7 этаж.">
+  <meta name="theme-color" content="#F3ECE0">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Beauty Lab — косметология и гинекология, Бишкек">
+  <meta property="og:description" content="Клиника инновационной косметологии и гинекологии доказательной медицины. Бишкек, ул. Исы Ахунбаева, 127/1.">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <script src="/js/boot.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;500&family=Noto+Sans:wght@300..700&family=Noto+Serif+Display:ital,wght@0,300..700;1,300..700&display=swap">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <script type="module" src="/js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#view" data-i18n="common.skip">Перейти к содержимому</a>
+
+  <!-- Заставка -->
+  <div id="preloader" aria-hidden="true">
+    <div class="pl-inner">
+      <svg class="pl-dial" viewBox="0 0 200 200" width="200" height="200" focusable="false">
+        <circle class="pl-ring" cx="100" cy="100" r="92" pathLength="1"/>
+        <circle class="pl-ring pl-ring-2" cx="100" cy="100" r="70" pathLength="1"/>
+        <g class="pl-ticks" id="pl-ticks"></g>
+        <line class="pl-needle" x1="100" y1="100" x2="100" y2="14"/>
+      </svg>
+      <div class="pl-word"><span class="pl-mask"><span class="pl-l" data-i="0">B</span></span><span class="pl-mask"><span class="pl-l" data-i="1">e</span></span><span class="pl-mask"><span class="pl-l" data-i="2">a</span></span><span class="pl-mask"><span class="pl-l" data-i="3">u</span></span><span class="pl-mask"><span class="pl-l" data-i="4">t</span></span><span class="pl-mask"><span class="pl-l" data-i="5">y</span></span><span class="pl-gap"></span><span class="pl-mask"><span class="pl-l pl-it" data-i="6">L</span></span><span class="pl-mask"><span class="pl-l pl-it" data-i="7">a</span></span><span class="pl-mask"><span class="pl-l pl-it" data-i="8">b</span></span></div>
+      <p class="pl-cap" id="pl-cap">Клиника инновационной косметологии и гинекологии доказательной медицины</p>
+      <div class="pl-count"><span id="pl-num">00</span><span class="pl-pct">/100</span></div>
+    </div>
+    <div class="pl-curtain pl-top"></div>
+    <div class="pl-curtain pl-bot"></div>
+  </div>
+
+  <!-- Переход между страницами -->
+  <div id="transition" aria-hidden="true">
+    <div class="tr-panel"><span class="tr-label" id="tr-label"></span></div>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-ring"></span><span class="cursor-dot"></span><span class="cursor-label" id="cursor-label"></span></div>
+
+  <header class="site-header" id="header">
+    <a class="logo" href="/" data-link aria-label="Beauty Lab" data-i18n-attr="aria-label:nav.home">
+      <svg class="logo-mark" viewBox="0 0 40 40" width="34" height="34" focusable="false" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1.2 2.4"/><path d="M20 2v6M20 32v6M2 20h6M32 20h6" stroke="currentColor" stroke-width="1"/><circle cx="20" cy="20" r="2.4" class="logo-core"/></svg>
+      <span class="logo-word">Beauty <em>Lab</em></span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация" data-i18n-attr="aria-label:nav.main">
+      <a href="/services" data-link data-nav="services"><span data-i18n="nav.services">Услуги</span></a>
+      <a href="/specialists" data-link data-nav="specialists"><span data-i18n="nav.specialists">Специалисты</span></a>
+      <a href="/about" data-link data-nav="about"><span data-i18n="nav.about">О клинике</span></a>
+      <a href="/gallery" data-link data-nav="gallery"><span data-i18n="nav.gallery">Галерея</span></a>
+      <a href="/reviews" data-link data-nav="reviews"><span data-i18n="nav.reviews">Отзывы</span></a>
+      <a href="/contacts" data-link data-nav="contacts"><span data-i18n="nav.contacts">Контакты</span></a>
+    </nav>
+    <div class="header-tools">
+      <div class="lang" role="group" aria-label="Язык" data-i18n-attr="aria-label:common.language">
+        <span class="lang-thumb" aria-hidden="true"></span>
+        <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+        <button type="button" data-lang="ky" aria-pressed="false">KG</button>
+      </div>
+      <a class="btn btn-sm btn-accent head-book" href="/booking" data-link data-magnetic><span data-i18n="common.book">Записаться</span></a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Меню" data-i18n-attr="aria-label:nav.menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <div class="menu-inner">
+      <p class="label menu-kicker" data-i18n="nav.menu">Меню</p>
+      <nav aria-label="Меню" data-i18n-attr="aria-label:nav.menu">
+        <a href="/" data-link data-i="0"><i>01</i><span data-i18n="nav.home">Главная</span></a>
+        <a href="/services" data-link data-i="1"><i>02</i><span data-i18n="nav.services">Услуги</span></a>
+        <a href="/specialists" data-link data-i="2"><i>03</i><span data-i18n="nav.specialists">Специалисты</span></a>
+        <a href="/about" data-link data-i="3"><i>04</i><span data-i18n="nav.about">О клинике</span></a>
+        <a href="/gallery" data-link data-i="4"><i>05</i><span data-i18n="nav.gallery">Галерея</span></a>
+        <a href="/reviews" data-link data-i="5"><i>06</i><span data-i18n="nav.reviews">Отзывы</span></a>
+        <a href="/contacts" data-link data-i="6"><i>07</i><span data-i18n="nav.contacts">Контакты</span></a>
+        <a href="/booking" data-link class="menu-book" data-i="7"><i>08</i><span data-i18n="common.book">Записаться</span></a>
+      </nav>
+      <div class="menu-foot label">
+        <a href="tel:+996556999956">+996 556 99 99 56</a>
+        <span data-i18n="contacts.addrShort">Исы Ахунбаева, 127/1, 7 этаж</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="view" tabindex="-1">
+    <noscript>
+      <section class="noscript">
+        <h1>Beauty Lab</h1>
+        <p>Клиника инновационной косметологии и гинекологии доказательной медицины.</p>
+        <p>Бишкек, ул. Исы Ахунбаева, 127/1, 7 этаж. Тел.: <a href="tel:+996556999956">+996 556 99 99 56</a>.</p>
+        <p><a href="https://n341528.alteg.io/" rel="noopener noreferrer">Онлайн-запись</a> · <a href="https://2gis.kg/bishkek/firm/70000001020320928" rel="noopener noreferrer">2ГИС</a> · <a href="https://www.instagram.com/beautylab.kg" rel="noopener noreferrer">Instagram</a></p>
+        <p>Для работы сайта включите JavaScript.</p>
+      </section>
+    </noscript>
+  </main>
+
+  <footer class="site-footer" id="footer"></footer>
+
+  <div class="mobile-bar" id="mobile-bar">
+    <a class="btn btn-accent" href="/booking" data-link><span data-i18n="common.book">Записаться</span></a>
+    <a class="btn btn-ghost" href="tel:+996556999956" aria-label="Позвонить" data-i18n-attr="aria-label:common.call"><span data-i18n="common.call">Позвонить</span></a>
+  </div>
+
+  <div class="sr-only" id="announcer" aria-live="polite" role="status"></div>
+</body>
+</html>
